@@ -15,7 +15,9 @@ provider "kubernetes" {
 
 variable "page_content" {
   type    = string
-  default = "<html><body style='background-color:lightgreen'><h1>Apache V1</h1></body></html>"
+  #default = "<html><body style='background-color:lightgreen'><h1>Apache #V1</h1></body></html>"
+default = "<html><body style='background-color:lightblue'><h1>Apache V2</h1></body></html>"
+
 }
 
 # Contenu de la page (index.html) via ConfigMap
